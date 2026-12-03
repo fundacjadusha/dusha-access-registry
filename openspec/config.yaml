@@ -1,18 +1,19 @@
 schema: spec-driven
 
 context: |
-  Wszystkie artefakty (proposal, design, specs, tasks) piszemy po polsku, prostym językiem.
-  Stos: Java 21, Spring Boot 3, Thymeleaf, Spring Data JPA, Spring Security, H2 na start, potem PostgreSQL, JUnit, GitHub Actions. Pakiet pl.dusha.dusha41.
-  Program przechowuje tylko metadane o dostępach. Nigdy nie zapisujemy haseł, kodów 2FA, tokenów ani kluczy API, także w danych testowych. W formularzach nie ma pól na hasło.
-  Tylko zmyślone dane testowe (np. Jan Testowy, Ewa Próbna, Ola Przykładowa, bot-raporty, bot-mail). Bez prawdziwych osób.
-  Do aplikacji ma dostęp tylko Zarząd.
-  Reguły i ich limity pochodzą z polityki bezpieczeństwa Yany (DUSHA-41); liczby są przykładowe, dopóki ich nie zatwierdzi.
+  Write all artifacts (proposal, design, specs, tasks), code, comments, commits and issues in English, in plain language.
+  UI texts shown to foundation staff stay in Polish.
+  Stack: Java 21, Spring Boot 3, Thymeleaf, Spring Data JPA, Spring Security, H2 for now, PostgreSQL later, JUnit, GitHub Actions. Package pl.dusha.dusha41.
+  The app stores access metadata only. Never store passwords, 2FA codes, tokens or API keys, including in test data. Forms have no password fields.
+  Fictional test data only (e.g. Jan Testowy, Ewa Próbna, Ola Przykładowa, bot-raporty, bot-mail). No real people.
+  Only the foundation board (Zarząd) can access the app.
+  Rules and their limits come from Yana's security policy (DUSHA-41); the numbers are examples until she approves them.
 
 rules:
   specs:
-    - Każda reguła ostrzeżeń ma co najmniej jeden scenariusz WHEN/THEN na danych testowych, żeby dało się z niego zrobić test JUnit.
+    - Every warning rule has at least one WHEN/THEN scenario on test data, so it can become a JUnit test.
   proposal:
-    - Zawsze napisz, co jest poza zakresem.
+    - Always state what is out of scope.
 
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
